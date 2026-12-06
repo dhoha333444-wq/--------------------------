@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#D7EFF5"><meta name="description" content="درس تفاعلي جامعي عن أهداف تكنولوجيا التعليم وأثرها، والمواطنة الرقمية ورؤية عُمان 2040، مع تعليق عربي وأسئلة واختبار ختامي.">
+  <title>أهداف تكنولوجيا التعليم والمواطنة الرقمية | درس تفاعلي</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./styles.css"><script defer src="./app.js"></script>
+</head>
+<body>
+  <audio id="voiceAudio" preload="metadata"></audio><audio id="musicAudio" src="./audio/ambient-ice.mp3" preload="auto" loop></audio>
+  <div class="aurora" aria-hidden="true"><i class="aurora-a"></i><i class="aurora-b"></i><i class="aurora-c"></i><i class="aurora-d"></i></div>
+  <header class="topbar">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><b></b><em></em></span><span><strong>مواطن رقمي</strong><small>الوحدة الأولى · الدرس الثالث</small></span></a>
+    <div class="course-tag"><span class="pulse"></span> مقرر تكنولوجيا التعليم</div>
+    <div class="top-actions"><button id="musicToggle" class="round-control" type="button" aria-pressed="false" title="تشغيل الموسيقى">♫<span class="sr-only">تشغيل الموسيقى</span></button><button id="captionToggle" class="round-control cc" type="button" aria-pressed="true" title="إخفاء النص المصاحب">CC<span class="sr-only">تبديل النص المصاحب</span></button></div>
+  </header>
+  <main id="top" class="wrap">
+    <div class="breadcrumbs"><span>الوحدة الأولى</span><b>›</b><span>الدرس الثالث</span><b>›</b><span>التكنولوجيا والمسؤولية</span></div>
+    <section class="hero"><div><span class="eyebrow">تعلّم أفضل، ومشاركة أرقى</span><h1>أهداف تكنولوجيا التعليم<br><em>والمواطنة الرقمية</em></h1></div><p>من أثر التقنية في المتعلم والمعلم، إلى حقوق وواجبات المواطن في المجتمع الرقمي.</p></section>
+    <div class="lesson-grid" id="lessonGrid">
+      <section class="video-column">
+        <div class="player-shell">
+          <div class="player-head"><div><span class="status-dot"></span><span id="playerLabel">ابدأ المشاهدة التفاعلية</span></div><span id="sceneLabel">المشهد 01 / 09</span></div>
+          <div id="visualStage" class="visual-stage" data-scene="0" data-accent="mint">
+            <div class="stage-mesh" aria-hidden="true"></div><div class="stage-orb orb-a" aria-hidden="true"></div><div class="stage-orb orb-b" aria-hidden="true"></div><div class="stage-ring" aria-hidden="true"></div>
+            <div id="sceneArt" class="scene-art" aria-hidden="true"></div>
+            <div id="stageCopy" class="stage-copy" hidden><span id="stageKicker">مدخل الدرس</span><h2 id="stageTitle">تعلّم أفضل،<br><em>ومشاركة أرقى.</em></h2><p id="stageDescription">كيف تسهم التقنية في تطوير التعلم، وما مسؤوليتنا في المجتمع الرقمي؟</p></div>
+            <div id="visualTags" class="visual-tags"></div>
+            <div id="captionBox" class="caption-box" hidden><span class="caption-marker"></span><p id="captionText">اضغط «ابدأ الدرس» لبدء التعليق الصوتي والنص المصاحب.</p></div>
+            <div id="checkpointLayer" class="checkpoint-layer" hidden></div>
+            <div id="welcomeLayer" class="welcome-layer"><span class="welcome-chip">درس تفاعلي · ٩ مشاهد</span><h2>التقنية تفتح الباب،<br><em>والوعي يصنع الفرق.</em></h2><p>ابدأ رحلة من أهداف تكنولوجيا التعليم إلى المواطنة الرقمية.</p><button id="startButton" class="primary-button">ابدأ الدرس <span>←</span></button><small>تعليق صوتي عربي · ٥ أسئلة أثناء المشاهدة · اختبار ختامي</small></div>
+            <div class="sound-bars" id="soundBars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="controls"><button id="playToggle" class="play-toggle" aria-label="تشغيل أو إيقاف مؤقت" disabled>▶</button><button id="replayButton" class="control-button" aria-label="إعادة المشهد" disabled>↺</button><div class="timecode"><b id="currentTime">00:00</b><span>/</span><span id="duration">00:00</span></div><input id="seekBar" type="range" min="0" max="1000" value="0" aria-label="التقدم في التعليق الصوتي" disabled><button id="muteToggle" class="control-button" aria-label="كتم الصوت" aria-pressed="false">◖</button><button id="previousButton" class="control-button" aria-label="المشهد السابق" disabled>›</button><button id="nextButton" class="control-button" aria-label="المشهد التالي" disabled>‹</button></div>
+          <div class="progress-track"><i id="progressFill"></i></div>
+        </div>
+        <section id="transcriptPanel" class="transcript-panel"><div class="transcript-heading"><div><span class="eyebrow">النص المصاحب</span><h2>استمع، وتأمل الفكرة</h2></div><span id="transcriptScene">المشهد 01 · تعليق عربي</span></div><p id="transcriptText">سيظهر النص المصاحب هنا متزامنًا مع المشهد.</p></section>
+      </section>
+      <aside class="side-column">
+        <section class="side-card"><div class="side-title"><div><span class="eyebrow">فهرس الدرس</span><h2>المشاهد</h2></div><span class="count-badge">09</span></div><div id="sceneList" class="scene-list"></div><p class="hint">تُفتح المشاهد بالتتابع، ويمكن الرجوع إلى ما شاهدته.</p></section>
+        <section class="side-card palette-card"><div class="side-title"><div><span class="eyebrow">لوحة الدرس</span><h2>طبقات المعنى</h2></div></div><div class="legend"><span class="legend-item"><i class="dot mint"></i>التعلم والأثر</span><span class="legend-item"><i class="dot lilac"></i>المواطنة والرؤية</span><span class="legend-item"><i class="dot orange"></i>التحديات والمسؤولية</span><span class="legend-item"><i class="dot sky"></i>المفاهيم والأدوار</span></div></section>
+      </aside>
+    </div>
+    <section class="pillars" id="pillars"><div class="section-heading"><div><span class="eyebrow">خريطة الدرس</span><h2>أربع محطات كبيرة</h2></div><p>اضغط محطة مفتوحة للعودة إلى مشهدها.</p></div><div class="pillar-grid" id="pillarGrid"></div></section>
+    <section id="quizGateway" class="quiz-gateway" hidden><span class="eyebrow">اكتملت المشاهدة</span><h2>جاهز لاختبار فهمك؟</h2><p>عشرة أسئلة اختيار من متعدد، سؤال واحد في كل مرة، مع تغذية راجعة فورية وشرح.</p><button id="beginQuiz" class="primary-button">ابدأ الاختبار <span>←</span></button></section>
+    <section id="quizView" class="quiz-view" hidden aria-live="polite"></section>
+    <footer><span>الوحدة الأولى · الدرس الثالث</span><span>التكنولوجيا أداة؛ والوعي والمسؤولية يصنعان الأثر.</span></footer>
+  </main>
+</body>
+</html>
